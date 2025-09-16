@@ -1,7 +1,7 @@
 import pandas as pd
 import random
 
-movies = pd.read_csv("C:\Users\MicahMoore\Desktop\Python Projects\Python Movie Picker\Movies - Sheet1.csv")
+movies = pd.read_csv("C:/Users/MicahMoore/Desktop/Python Projects/Python Movie Picker/Movies - Sheet1.csv")
 
 # List of all titles
 title = movies["Title"].tolist()
